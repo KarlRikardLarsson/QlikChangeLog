@@ -1,1 +1,1 @@
-https://qlik.dev/changelog/273-oauth-token-durations/
+https://qlik.dev/changelog/275-qlik-embed-lifecycle-events/
