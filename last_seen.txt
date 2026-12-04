@@ -1,1 +1,1 @@
-https://qlik.dev/changelog/275-qlik-embed-lifecycle-events/
+https://qlik.dev/changelog/276-license-consumption-reported-event/
