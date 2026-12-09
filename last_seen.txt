@@ -1,1 +1,1 @@
-https://qlik.dev/changelog/276-license-consumption-reported-event/
+https://qlik.dev/changelog/277-analytics-reloads-api/
