@@ -1,1 +1,1 @@
-https://qlik.dev/changelog/277-analytics-reloads-api/
+https://qlik.dev/changelog/280-data-asset-change-processing-finished-event/
