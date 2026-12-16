@@ -1,1 +1,1 @@
-https://qlik.dev/changelog/280-data-asset-change-processing-finished-event/
+https://qlik.dev/changelog/284-data-quality-rules-api/
